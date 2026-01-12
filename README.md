@@ -1,13 +1,27 @@
-# Facial Clocking System 📸
+### Facial Clocking System
 
-## Overview
-A biometric attendance automation system designed to eliminate manual tracking errors. This project uses computer vision to detect and recognize student faces in real-time and automatically logs their attendance.
+### Code Requirements
+- Opencv(`pip install opencv-python`)
+- Tkinter(Available in python)
+- PIL (`pip install Pillow`)
+- Pandas(`pip install pandas`)
 
-## 🚀 Features
-- **Real-time Detection:** Identifies faces using live video feed.
-- **Accuracy:** High accuracy recognition using the `face_recognition` library.
-- **Automated Logging:** Saves time/date of entry automatically.
+### What steps you have to follow?? 
+- Create a `TrainingImage` folder in a project.
+- Open a `AMS_Run.py` and change the all paths with your system path
+- Run `AMS_Run.py`.
 
-## 🛠️ Tech Stack
-- **Language:** Python
-- **Libraries:** OpenCV, Face_Recognition, NumPy
+### Project Structure
+
+- After run you need to give your face data to system so enter your ID and name in box than click on `Take Images` button.
+- It will collect 71 images of your faces, it save a images in `TrainingImage` folder
+- After that we need to train a model for train a model click on `Train Image` button.
+- It will take 5-10 minutes for training(for 10 person data).
+- After training click on `Automatic Attendance` ,it can fill attendace by your face using our trained model (model will save in `TrainingImageLabel` )
+- it will create `.csv` file of attendance according to time & subject.
+- You can store data in database (install MySQL),change the DB name according to your in `AMS_Run.py`.
+
+
+### Notes
+- It will require high processing power(I have 8 GB RAM & 2 GB GC)
+- Noisy image can reduce your accuracy so quality of images matter.
