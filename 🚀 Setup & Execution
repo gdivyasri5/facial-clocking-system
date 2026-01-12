@@ -1,0 +1,30 @@
+Note: This repository contains the source code. You must set up the local directories for data storage.
+
+Clone the Repository.
+
+Create Directories: Manually create these empty folders in the project directory:
+
+TrainingImage (Stores face samples)
+
+TrainingImageLabel (Stores the trained model)
+
+Attendance (Stores the final CSV logs)
+
+Run the Application:
+
+Bash
+
+python AMS_Run.py
+💻 Usage Workflow
+Register: Enter ID/Name -> Click Take Images.
+
+Train: Click Train Image (The system will save the model to TrainingImageLabel).
+
+Run: Click Automatic Attendance to log entry time.
+
+⚠️ Files Included
+AMS_Run.py: Main execution script.
+
+haarcascade_*.xml: Pre-trained models for face detection.
+
+training.py / testing.py: Helper scripts for model retraining.
